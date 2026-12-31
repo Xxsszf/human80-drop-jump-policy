@@ -1,0 +1,157 @@
+{
+  "time": "2026-12-31 16:04:20",
+  "u": 2341,
+  "steps": 460259328,
+  "score": 15.671334963202872,
+  "passed": 7,
+  "n": 7,
+  "episodes": [
+    {
+      "back_cm": 1.16,
+      "z240_cm": 80.02608396242285,
+      "initial_velocity_xy": [
+        0.0,
+        0.0
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.47,
+      "knee_deg": 117.36,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.727,
+      "com_z_rmse_cm": 1.954,
+      "final_speed": 0.007187256559522898,
+      "score": 13.681866911541018
+    },
+    {
+      "back_cm": 1.45,
+      "z240_cm": 80.03123158478263,
+      "initial_velocity_xy": [
+        0.015,
+        0.0
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.22,
+      "knee_deg": 117.61,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.785,
+      "com_z_rmse_cm": 1.959,
+      "final_speed": 0.008391061893125534,
+      "score": 13.673202609366088
+    },
+    {
+      "back_cm": 1.45,
+      "z240_cm": 80.02787530260879,
+      "initial_velocity_xy": [
+        -0.015,
+        0.0
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.22,
+      "knee_deg": 117.61,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.784,
+      "com_z_rmse_cm": 1.959,
+      "final_speed": 0.008484425720600125,
+      "score": 13.672600097473001
+    },
+    {
+      "back_cm": 1.47,
+      "z240_cm": 79.94274070744471,
+      "initial_velocity_xy": [
+        0.0,
+        0.015
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.28,
+      "knee_deg": 117.84,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.894,
+      "com_z_rmse_cm": 1.986,
+      "final_speed": 0.008673430538348079,
+      "score": 13.664606289321895
+    },
+    {
+      "back_cm": 1.13,
+      "z240_cm": 79.92909599435819,
+      "initial_velocity_xy": [
+        0.0,
+        -0.015
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.45,
+      "knee_deg": 117.69,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.859,
+      "com_z_rmse_cm": 1.975,
+      "final_speed": 0.012681086252916963,
+      "score": 13.632708395905379
+    },
+    {
+      "back_cm": 1.57,
+      "z240_cm": 79.97350668432294,
+      "initial_velocity_xy": [
+        0.025,
+        0.025
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.26,
+      "knee_deg": 117.79,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.871,
+      "com_z_rmse_cm": 1.985,
+      "final_speed": 0.009089491014676584,
+      "score": 13.665754079084198
+    },
+    {
+      "back_cm": 1.52,
+      "z240_cm": 80.07547224089545,
+      "initial_velocity_xy": [
+        -0.025,
+        -0.025
+      ],
+      "success": true,
+      "stable": true,
+      "duration": 3.4,
+      "end": "end",
+      "forward_cm": 92.3,
+      "knee_deg": 117.42,
+      "flight_s": 0.46,
+      "takeoff": 1.33,
+      "touchdown": 1.79,
+      "joint_rmse_deg": 8.642,
+      "com_z_rmse_cm": 1.95,
+      "final_speed": 0.015337706365548287,
+      "score": 13.655220276773104
+    }
+  ]
+}

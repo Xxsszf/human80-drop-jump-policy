@@ -1,0 +1,28 @@
+{
+  "policy_sha256": "c769113eecde0f8f9b2130c89f016df4fb4345ea14c44f9c60cde2b5721a1f15",
+  "training_reference_sha256": "e2bf0afba06d5f437410c73b6405f532ec486e01636851eff93d468cd1d8b725",
+  "random_completed": 32,
+  "random_n": 32,
+  "standard": {
+    "back_cm": 1.16,
+    "z240_cm": 80.02608396242285,
+    "initial_velocity_xy": [
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "stable": true,
+    "duration": 3.4,
+    "end": "end",
+    "forward_cm": 92.47,
+    "knee_deg": 117.36,
+    "flight_s": 0.46,
+    "takeoff": 1.33,
+    "touchdown": 1.79,
+    "joint_rmse_deg": 8.727,
+    "com_z_rmse_cm": 1.954,
+    "final_speed": 0.007187256559522898,
+    "score": 13.681866911541018
+  },
+  "scope": "1 m platform, no external push, randomized initial horizontal velocity only."
+}

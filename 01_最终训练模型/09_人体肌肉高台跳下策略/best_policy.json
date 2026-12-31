@@ -1,0 +1,15 @@
+{
+  "iteration": 2341,
+  "training_steps": 460259328,
+  "normalization": "embedded",
+  "reward_profile": "drop_jump_recovery_v2",
+  "format": "TorchScript",
+  "observation_dim": 165,
+  "action_dim": 80,
+  "control_hz": 100,
+  "components": [
+    "feedforward",
+    "joint feedback",
+    "shared PPO residual"
+  ]
+}
